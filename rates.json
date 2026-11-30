@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-11-29T10:55:01+00:00",
+ "generated_utc": "2026-11-30T12:09:27+00:00",
  "currency": "GBP",
  "search": {
   "nights": 7,
@@ -316,14 +316,14 @@
    "per_night": 119.0
   },
   "beach-diamonds-mapenzi-zanzibar-tanzania": {
-   "price": 1022,
+   "price": 966,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 146.0
+   "per_night": 138.0
   },
   "beach-diamonds-thudufushi-villas-water-maldives-all-maldives": {
    "price": 2639,
@@ -386,14 +386,14 @@
    "per_night": 204.0
   },
   "beach-neptune-pwani-resort-spa-zanzibar-tanzania": {
-   "price": 1834,
+   "price": 1827,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 262.0
+   "per_night": 261.0
   },
   "beach-palms-resort-southern-diani-beach-kenya": {
    "price": 1022,
@@ -596,14 +596,14 @@
    "per_night": 686.0
   },
   "falls-lodge-safari-victoria-victoria-falls-zimbabwe": {
-   "price": 969,
+   "price": 990,
    "board": "",
    "nights": 3,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 323.0
+   "per_night": 330.0
   },
   "falls-the-victoria-victoria-falls-zimbabwe": {
    "price": 1293,
