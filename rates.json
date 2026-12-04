@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-03T00:59:08+00:00",
+ "generated_utc": "2026-12-04T03:32:08+00:00",
  "currency": "GBP",
  "search": {
   "nights": 7,
@@ -226,14 +226,14 @@
    "per_night": 167.0
   },
   "attitude-zilwa-mauritius-island-mauritius": {
-   "price": 1036,
+   "price": 1029,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 148.0
+   "per_night": 147.0
   },
   "ayada-maldives-maldives-all-locations-maldives": {
    "price": 1932,
@@ -316,14 +316,14 @@
    "per_night": 120.0
   },
   "beach-diamonds-mapenzi-zanzibar-tanzania": {
-   "price": 945,
+   "price": 1015,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 135.0
+   "per_night": 145.0
   },
   "beach-diamonds-thudufushi-villas-water-maldives-all-maldives": {
    "price": 2653,
@@ -406,14 +406,14 @@
    "per_night": 146.0
   },
   "beach-resort-sarova-whitesands-mombasa-kenya": {
-   "price": 1001,
+   "price": 1008,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 143.0
+   "per_night": 144.0
   },
   "beach-resort-tanzanite-zanzibar-tanzania": {
    "price": 406,
@@ -516,14 +516,14 @@
    "per_night": 366.0
   },
   "cliff-resort-sea-spa-zanzibar-5-stars-zanzibar-tanzania": {
-   "price": 889,
+   "price": 896,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 127.0
+   "per_night": 128.0
   },
   "cliff-resort-sea-spa-zanzibar-zanzibar-tanzania": {
    "price": 2086,
@@ -956,14 +956,14 @@
    "per_night": 243.0
   },
   "nungwi-dreams-by-mantis-nungwi-norway": {
-   "price": 1022,
+   "price": 1162,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 146.0
+   "per_night": 166.0
   },
   "ocean-paradise-resort-spa-pwani-mchangani-portugal": {
    "price": 777,
