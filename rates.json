@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-05T11:07:05+00:00",
+ "generated_utc": "2026-12-06T10:47:40+00:00",
  "currency": "GBP",
  "search": {
   "nights": 7,
@@ -26,14 +26,14 @@
    "per_night": 222.0
   },
   "adaaran-meedhupparu-select-maldives-all-locations-maldives": {
-   "price": 2226,
+   "price": 2296,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 318.0
+   "per_night": 328.0
   },
   "adaaran-meedhupparu-select-meedhupparu-maldives": {
    "price": 3143,
@@ -136,14 +136,14 @@
    "per_night": 1277.0
   },
   "angaga-island-resort-spa-maldives-all-locations-maldives": {
-   "price": 1701,
+   "price": 1253,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 243.0
+   "per_night": 179.0
   },
   "astoria-ithaafushi-maldives-waldorf-maldives-all-locations-maldives": {
    "price": 14042,
@@ -176,14 +176,14 @@
    "per_night": 792.0
   },
   "athuruga-beach-diamonds-villas-water-maldives-all-maldives": {
-   "price": 2639,
+   "price": 2632,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 377.0
+   "per_night": 376.0
   },
   "atmosphere-kanifushi-maldives-maldives-all-locations-maldives": {
    "price": 10416,
@@ -316,14 +316,14 @@
    "per_night": 119.0
   },
   "beach-diamonds-mapenzi-zanzibar-tanzania": {
-   "price": 1022,
+   "price": 945,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 146.0
+   "per_night": 135.0
   },
   "beach-diamonds-thudufushi-villas-water-maldives-all-maldives": {
    "price": 2639,
@@ -476,14 +476,14 @@
    "per_night": 1874.0
   },
   "choice-coral-smart-strand-4-stars-seychelles-island-seychelles": {
-   "price": 1225,
+   "price": 1295,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 175.0
+   "per_night": 185.0
   },
   "cinnamon-dhonveli-maldives-maldives-all-locations-maldives": {
    "price": 1701,
