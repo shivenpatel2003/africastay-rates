@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-06T10:47:40+00:00",
+ "generated_utc": "2026-12-07T12:00:09+00:00",
  "currency": "GBP",
  "search": {
   "nights": 7,
@@ -46,14 +46,14 @@
    "per_night": 449.0
   },
   "adaaran-select-hudhuran-fushi-lhohifushi-usa": {
-   "price": 1925,
+   "price": 1932,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 275.0
+   "per_night": 276.0
   },
   "adonia-beach-jaz-resort-zanzibar-tanzania": {
    "price": 840,
@@ -66,14 +66,14 @@
    "per_night": 120.0
   },
   "all-beach-inclusive-neptune-resort-spa-village-mombasa-kenya": {
-   "price": 1190,
+   "price": 1197,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 170.0
+   "per_night": 171.0
   },
   "all-club-inclusive-noonu-robinson-maldives-all-locations-maldives": {
    "price": 3402,
@@ -106,24 +106,24 @@
    "per_night": 315.0
   },
   "amaan-bungalows-zanzibar-tanzania": {
-   "price": 511,
+   "price": 623,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 73.0
+   "per_night": 89.0
   },
   "anantara-kihavah-maldives-villas-maldives-all-locations-maldives": {
-   "price": 9443,
+   "price": 9464,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 1349.0
+   "per_night": 1352.0
   },
   "anantara-maia-seychelles-villas-mahe-island-seychelles-seychelles": {
    "price": 8939,
@@ -146,44 +146,44 @@
    "per_night": 179.0
   },
   "astoria-ithaafushi-maldives-waldorf-maldives-all-locations-maldives": {
-   "price": 14042,
+   "price": 14070,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 2006.0
+   "per_night": 2010.0
   },
   "at-four-giraavaru-landaa-maldives-resort-seasons-maldives-all-locations-maldives": {
-   "price": 12250,
+   "price": 12278,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 1750.0
+   "per_night": 1754.0
   },
   "at-four-huraa-kuda-maldives-resort-seasons-maldives-all-locations-maldives": {
-   "price": 5544,
+   "price": 5558,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 792.0
+   "per_night": 794.0
   },
   "athuruga-beach-diamonds-villas-water-maldives-all-maldives": {
-   "price": 2632,
+   "price": 2639,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 376.0
+   "per_night": 377.0
   },
   "atmosphere-kanifushi-maldives-maldives-all-locations-maldives": {
    "price": 10416,
@@ -196,14 +196,14 @@
    "per_night": 1488.0
   },
   "atoll-riu-maldives-all-locations-maldives": {
-   "price": 1841,
+   "price": 1939,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 263.0
+   "per_night": 277.0
   },
   "attitude-matemwe-zanzibar-tanzania": {
    "price": 1001,
@@ -266,14 +266,14 @@
    "per_night": 180.0
   },
   "bamburi-beach-mombasa-kenya": {
-   "price": 1323,
+   "price": 1330,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 189.0
+   "per_night": 190.0
   },
   "baobab-beach-resort-spa-diani-beach-kenya": {
    "price": 1589,
@@ -286,14 +286,14 @@
    "per_night": 227.0
   },
   "bathala-maldives-sandies-maldives-all-locations-maldives": {
-   "price": 2576,
+   "price": 2583,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 368.0
+   "per_night": 369.0
   },
   "bay-beach-beau-berjaya-casino-resort-vallon-3-stars-seychelles-island-seychelles": {
    "price": 1057,
@@ -306,34 +306,34 @@
    "per_night": 151.0
   },
   "beach-berjaya-praslin-3-stars-seychelles-island-seychelles": {
-   "price": 833,
+   "price": 840,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 119.0
+   "per_night": 120.0
   },
   "beach-diamonds-mapenzi-zanzibar-tanzania": {
-   "price": 945,
+   "price": 1078,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 135.0
+   "per_night": 154.0
   },
   "beach-diamonds-thudufushi-villas-water-maldives-all-maldives": {
-   "price": 2639,
+   "price": 2653,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 377.0
+   "per_night": 379.0
   },
   "beach-diani-reef-resort-spa-diani-beach-kenya": {
    "price": 1267,
@@ -356,14 +356,14 @@
    "per_night": 87.0
   },
   "beach-lily-resort-spa-5-stars-maldives-maldives": {
-   "price": 4529,
+   "price": 4536,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 647.0
+   "per_night": 648.0
   },
   "beach-mauritius-oberoi-resort-the-mauritius-island-mauritius": {
    "price": 2660,
@@ -386,14 +386,14 @@
    "per_night": 205.0
   },
   "beach-neptune-pwani-resort-spa-zanzibar-tanzania": {
-   "price": 1834,
+   "price": 1841,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 262.0
+   "per_night": 263.0
   },
   "beach-palms-resort-southern-diani-beach-kenya": {
    "price": 1022,
@@ -406,14 +406,14 @@
    "per_night": 146.0
   },
   "beach-resort-sarova-whitesands-mombasa-kenya": {
-   "price": 1001,
+   "price": 1008,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 143.0
+   "per_night": 144.0
   },
   "beach-resort-tanzanite-zanzibar-tanzania": {
    "price": 406,
@@ -426,14 +426,14 @@
    "per_night": 58.0
   },
   "beachcomber-luxury-palm-royal-mauritius-island-mauritius": {
-   "price": 4179,
+   "price": 4186,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 597.0
+   "per_night": 598.0
   },
   "blu-lafayette-mauritius-poste-radisson-resort-spa-mauritius-island-mauritius": {
    "price": 1435,
@@ -466,94 +466,94 @@
    "per_night": 1365.0
   },
   "carlton-fari-islands-maldives-ritz-the-maldives-all-locations-maldives": {
-   "price": 13118,
+   "price": 13146,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 1874.0
+   "per_night": 1878.0
   },
   "choice-coral-smart-strand-4-stars-seychelles-island-seychelles": {
-   "price": 1295,
+   "price": 1344,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 185.0
+   "per_night": 192.0
   },
   "cinnamon-dhonveli-maldives-maldives-all-locations-maldives": {
-   "price": 1701,
+   "price": 1757,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 243.0
+   "per_night": 251.0
   },
   "cinnamon-hakuraa-huraa-maldives-maldives-all-locations-maldives": {
-   "price": 2492,
+   "price": 2569,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 356.0
+   "per_night": 367.0
   },
   "cinnamon-maldives-velifushi-maldives-all-locations-maldives": {
-   "price": 2548,
+   "price": 2807,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 364.0
+   "per_night": 401.0
   },
   "cliff-resort-sea-spa-zanzibar-5-stars-zanzibar-tanzania": {
-   "price": 896,
+   "price": 889,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 128.0
+   "per_night": 127.0
   },
   "cliff-resort-sea-spa-zanzibar-zanzibar-tanzania": {
-   "price": 2072,
+   "price": 2079,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 296.0
+   "per_night": 297.0
   },
   "constance-ephelia-mahe-island-seychelles-seychelles": {
-   "price": 2926,
+   "price": 2933,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 418.0
+   "per_night": 419.0
   },
   "constance-lemuria-seychelles-5-stars-seychelles-island-seychelles": {
-   "price": 4501,
+   "price": 4515,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 643.0
+   "per_night": 645.0
   },
   "constance-maldives-moofushi-maldives-all-locations-maldives": {
    "price": 3766,
@@ -586,24 +586,24 @@
    "per_night": 135.0
   },
   "emerald-faarufushi-resort-spa-maldives-all-locations-maldives": {
-   "price": 4809,
+   "price": 4823,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 687.0
+   "per_night": 689.0
   },
   "falls-lodge-safari-victoria-victoria-falls-zimbabwe": {
-   "price": 993,
+   "price": 996,
    "board": "",
    "nights": 3,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 331.0
+   "per_night": 332.0
   },
   "falls-the-victoria-victoria-falls-zimbabwe": {
    "price": 1293,
@@ -616,54 +616,54 @@
    "per_night": 431.0
   },
   "four-resort-seasons-seychelles-mahe-island-seychelles-seychelles": {
-   "price": 11424,
+   "price": 11452,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 1632.0
+   "per_night": 1636.0
   },
   "fushi-huvafen-maldives-all-locations-maldives": {
-   "price": 8309,
+   "price": 8330,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 1187.0
+   "per_night": 1190.0
   },
   "fushi-iru-siyam-sun-the-maldives-all-locations-maldives": {
-   "price": 2562,
+   "price": 2646,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 366.0
+   "per_night": 378.0
   },
   "fushi-soneva-maldives-all-locations-maldives": {
-   "price": 16716,
+   "price": 16751,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 2388.0
+   "per_night": 2393.0
   },
   "hilton-northolme-resort-seychelles-spa-seychelles-all-seychelles": {
-   "price": 3031,
+   "price": 3038,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 433.0
+   "per_night": 434.0
   },
   "innahura-maldives-resort-maldives-all-locations-maldives": {
    "price": 4207,
@@ -686,14 +686,14 @@
    "per_night": 180.0
   },
   "island-jumeirah-maldives-olhahali-maldives-all-locations-maldives": {
-   "price": 8512,
+   "price": 8533,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 1216.0
+   "per_night": 1219.0
   },
   "island-kagi-maldives-spa-maldives-all-locations-maldives": {
    "price": 4179,
@@ -706,14 +706,14 @@
    "per_night": 597.0
   },
   "island-maldives-milaidhoo-maldives-all-locations-maldives": {
-   "price": 8764,
+   "price": 8785,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 1252.0
+   "per_night": 1255.0
   },
   "island-maldives-resort-summer-maldives-all-locations-maldives": {
    "price": 2100,
@@ -776,44 +776,44 @@
    "per_night": 761.0
   },
   "island-resort-thulhagiri-maldives-all-locations-maldives": {
-   "price": 1911,
+   "price": 1918,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 273.0
+   "per_night": 274.0
   },
   "jambo-riu-zanzibar-tanzania": {
-   "price": 1225,
+   "price": 1232,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 175.0
+   "per_night": 176.0
   },
   "jani-soneva-maldives-all-locations-maldives": {
-   "price": 16912,
+   "price": 16947,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 2416.0
+   "per_night": 2421.0
   },
   "joali-maldives-maldives-all-locations-maldives": {
-   "price": 16359,
+   "price": 16394,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 2337.0
+   "per_night": 2342.0
   },
   "jw-maldives-marriott-resort-spa-maldives-all-locations-maldives": {
    "price": 4669,
@@ -836,14 +836,14 @@
    "per_night": 185.0
   },
   "kuredu-maldives-resort-spa-maldives-all-locations-maldives": {
-   "price": 1351,
+   "price": 1358,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 193.0
+   "per_night": 194.0
   },
   "le-m-ridien-ile-maurice-pointe-aux-piments-norway": {
    "price": 1596,
@@ -866,14 +866,14 @@
    "per_night": 122.0
   },
   "lodge-the-wallow-victoria-falls-zimbabwe": {
-   "price": 1380,
+   "price": 1383,
    "board": "",
    "nights": 3,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 460.0
+   "per_night": 461.0
   },
   "lux-grand-baie-resort-residences-pereybere-usa": {
    "price": 2569,
@@ -886,14 +886,14 @@
    "per_night": 367.0
   },
   "lux-grand-gaube-resort-villas-grand-gaube-new-zealand": {
-   "price": 1645,
+   "price": 1652,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 235.0
+   "per_night": 236.0
   },
   "maldivas-palace-riu-maldives-all-locations-maldives": {
    "price": 2016,
@@ -916,14 +916,14 @@
    "per_night": 1500.0
   },
   "maldives-siyam-world-maldives-all-locations-maldives": {
-   "price": 4123,
+   "price": 4179,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 589.0
+   "per_night": 597.0
   },
   "maritim-mauritius-resort-spa-balaclava-mauritius": {
    "price": 1274,
@@ -936,14 +936,14 @@
    "per_night": 182.0
   },
   "meeru-maldives-resort-island-meeru-maldives": {
-   "price": 1442,
+   "price": 1449,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 206.0
+   "per_night": 207.0
   },
   "mora-the-zanzibar-matemwe-zanzibar-tanzania": {
    "price": 1701,
@@ -976,24 +976,24 @@
    "per_night": 111.0
   },
   "olhuveli-siyam-sun-maldives-all-locations-maldives": {
-   "price": 2219,
+   "price": 2289,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 317.0
+   "per_night": 327.0
   },
   "palm-river-the-victoria-falls-zimbabwe": {
-   "price": 1002,
+   "price": 1005,
    "board": "",
    "nights": 3,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 334.0
+   "per_night": 335.0
   },
   "paradise-sun-praslin-island-seychelles-seychelles": {
    "price": 2485,
@@ -1026,14 +1026,14 @@
    "per_night": 112.0
   },
   "robinson-maldives-funamadua-maldives": {
-   "price": 2100,
+   "price": 2107,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 300.0
+   "per_night": 301.0
   },
   "royal-island-resort-maldives-horubadhoo-usa": {
    "price": 2107,
@@ -1046,14 +1046,14 @@
    "per_night": 301.0
   },
   "seychelles-story-mahe-island-seychelles-seychelles": {
-   "price": 2149,
+   "price": 2156,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 307.0
+   "per_night": 308.0
   },
   "sultan-sands-island-resort-spa-kiwengwa-mauritania": {
    "price": 882,
@@ -1129,7 +1129,7 @@
    "is_destination_tile": true
   },
   "seychelles": {
-   "price": 833,
+   "price": 840,
    "board": "",
    "nights": 7,
    "adults": 2,
