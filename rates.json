@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-12T17:15:20+00:00",
+ "generated_utc": "2026-12-13T16:33:20+00:00",
  "currency": "GBP",
  "search": {
   "nights": 7,
@@ -246,14 +246,14 @@
    "per_night": 276.0
   },
   "azao-resort-spa-pongwe-zanzibar-tanzania": {
-   "price": 532,
+   "price": 560,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 76.0
+   "per_night": 80.0
   },
   "balaclava-fort-intercontinental-mauritius-resort-balaclava-mauritius": {
    "price": 1260,
@@ -336,14 +336,14 @@
    "per_night": 388.0
   },
   "beach-diani-reef-resort-spa-diani-beach-kenya": {
-   "price": 1274,
+   "price": 1337,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 182.0
+   "per_night": 191.0
   },
   "beach-leopard-resort-spa-diani-beach-kenya": {
    "price": 609,
@@ -606,14 +606,14 @@
    "per_night": 333.0
   },
   "falls-the-victoria-victoria-falls-zimbabwe": {
-   "price": 1293,
+   "price": 1308,
    "board": "",
    "nights": 3,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 431.0
+   "per_night": 436.0
   },
   "four-resort-seasons-seychelles-mahe-island-seychelles-seychelles": {
    "price": 11480,
