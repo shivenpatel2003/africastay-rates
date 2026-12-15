@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-14T17:56:15+00:00",
+ "generated_utc": "2026-12-15T22:03:19+00:00",
  "currency": "GBP",
  "search": {
   "nights": 7,
@@ -196,14 +196,14 @@
    "per_night": 1488.0
   },
   "atoll-riu-maldives-all-locations-maldives": {
-   "price": 1848,
+   "price": 1841,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 264.0
+   "per_night": 263.0
   },
   "attitude-matemwe-zanzibar-tanzania": {
    "price": 1001,
@@ -306,24 +306,24 @@
    "per_night": 148.0
   },
   "beach-berjaya-praslin-3-stars-seychelles-island-seychelles": {
-   "price": 840,
+   "price": 868,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 120.0
+   "per_night": 124.0
   },
   "beach-diamonds-mapenzi-zanzibar-tanzania": {
-   "price": 1148,
+   "price": 1106,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 164.0
+   "per_night": 158.0
   },
   "beach-diamonds-thudufushi-villas-water-maldives-all-maldives": {
    "price": 2709,
@@ -406,14 +406,14 @@
    "per_night": 146.0
   },
   "beach-resort-sarova-whitesands-mombasa-kenya": {
-   "price": 1064,
+   "price": 1043,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 152.0
+   "per_night": 149.0
   },
   "beach-resort-tanzanite-zanzibar-tanzania": {
    "price": 406,
@@ -476,14 +476,14 @@
    "per_night": 1878.0
   },
   "choice-coral-smart-strand-4-stars-seychelles-island-seychelles": {
-   "price": 1232,
+   "price": 1148,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 176.0
+   "per_night": 164.0
   },
   "cinnamon-dhonveli-maldives-maldives-all-locations-maldives": {
    "price": 1806,
@@ -726,14 +726,14 @@
    "per_night": 300.0
   },
   "island-medhufushi-resort-maldives-all-locations-maldives": {
-   "price": 889,
+   "price": 896,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 127.0
+   "per_night": 128.0
   },
   "island-nautica-paradise-resort-villa-maldives-all-locations-maldives": {
    "price": 1554,
@@ -786,14 +786,14 @@
    "per_night": 274.0
   },
   "jambo-riu-zanzibar-tanzania": {
-   "price": 1295,
+   "price": 1274,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 185.0
+   "per_night": 182.0
   },
   "jani-soneva-maldives-all-locations-maldives": {
    "price": 16947,
@@ -826,14 +826,14 @@
    "per_night": 751.0
   },
   "kandima-maldives-maldives-all-maldives": {
-   "price": 1323,
+   "price": 1330,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 189.0
+   "per_night": 190.0
   },
   "kuredu-maldives-resort-spa-maldives-all-locations-maldives": {
    "price": 1358,
@@ -1046,14 +1046,14 @@
    "per_night": 322.0
   },
   "seychelles-story-mahe-island-seychelles-seychelles": {
-   "price": 2156,
+   "price": 2786,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 308.0
+   "per_night": 398.0
   },
   "sultan-sands-island-resort-spa-kiwengwa-mauritania": {
    "price": 1057,
@@ -1118,7 +1118,7 @@
    "is_destination_tile": true
   },
   "maldives": {
-   "price": 889,
+   "price": 896,
    "board": "",
    "nights": 7,
    "adults": 2,
@@ -1129,7 +1129,7 @@
    "is_destination_tile": true
   },
   "seychelles": {
-   "price": 840,
+   "price": 868,
    "board": "",
    "nights": 7,
    "adults": 2,
