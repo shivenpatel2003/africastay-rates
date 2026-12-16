@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-15T22:03:19+00:00",
+ "generated_utc": "2026-12-16T13:44:05+00:00",
  "currency": "GBP",
  "search": {
   "nights": 7,
@@ -176,14 +176,14 @@
    "per_night": 794.0
   },
   "athuruga-beach-diamonds-villas-water-maldives-all-maldives": {
-   "price": 2730,
+   "price": 2758,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 390.0
+   "per_night": 394.0
   },
   "atmosphere-kanifushi-maldives-maldives-all-locations-maldives": {
    "price": 10416,
@@ -326,14 +326,14 @@
    "per_night": 158.0
   },
   "beach-diamonds-thudufushi-villas-water-maldives-all-maldives": {
-   "price": 2709,
+   "price": 2716,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 387.0
+   "per_night": 388.0
   },
   "beach-diani-reef-resort-spa-diani-beach-kenya": {
    "price": 1337,
