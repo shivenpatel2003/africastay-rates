@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-24T09:14:21+00:00",
+ "generated_utc": "2026-12-25T09:25:19+00:00",
  "currency": "GBP",
  "search": {
   "nights": 7,
@@ -326,14 +326,14 @@
    "per_night": 126.0
   },
   "beach-diamonds-mapenzi-zanzibar-tanzania": {
-   "price": 1120,
+   "price": 1134,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 160.0
+   "per_night": 162.0
   },
   "beach-diamonds-thudufushi-villas-water-maldives-all-maldives": {
    "price": 2723,
@@ -1016,14 +1016,14 @@
    "per_night": 388.0
   },
   "paradise-sun-praslin-island-seychelles-seychelles": {
-   "price": 2415,
+   "price": 2401,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 345.0
+   "per_night": 343.0
   },
   "raffles-seychelles-praslin-island-seychelles-seychelles": {
    "price": 5572,
