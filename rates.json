@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-25T09:25:19+00:00",
+ "generated_utc": "2026-12-26T08:59:26+00:00",
  "currency": "GBP",
  "search": {
   "nights": 7,
@@ -326,14 +326,14 @@
    "per_night": 126.0
   },
   "beach-diamonds-mapenzi-zanzibar-tanzania": {
-   "price": 1134,
+   "price": 1113,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 162.0
+   "per_night": 159.0
   },
   "beach-diamonds-thudufushi-villas-water-maldives-all-maldives": {
    "price": 2723,
@@ -346,14 +346,14 @@
    "per_night": 389.0
   },
   "beach-diani-reef-resort-spa-diani-beach-kenya": {
-   "price": 1484,
+   "price": 1456,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 212.0
+   "per_night": 208.0
   },
   "beach-leopard-resort-spa-diani-beach-kenya": {
    "price": 609,
