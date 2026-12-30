@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-29T09:57:59+00:00",
+ "generated_utc": "2026-12-30T09:48:07+00:00",
  "currency": "GBP",
  "search": {
   "nights": 7,
@@ -326,14 +326,14 @@
    "per_night": 125.0
   },
   "beach-diamonds-mapenzi-zanzibar-tanzania": {
-   "price": 1043,
+   "price": 1099,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 149.0
+   "per_night": 157.0
   },
   "beach-diamonds-thudufushi-villas-water-maldives-all-maldives": {
    "price": 2709,
@@ -606,24 +606,24 @@
    "per_night": 709.0
   },
   "emerald-maldives-resort-spa-maldives-all-locations-maldives": {
-   "price": 10577,
+   "price": 10381,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 1511.0
+   "per_night": 1483.0
   },
   "falls-lodge-safari-victoria-victoria-falls-zimbabwe": {
-   "price": 987,
+   "price": 900,
    "board": "",
    "nights": 3,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 329.0
+   "per_night": 300.0
   },
   "falls-the-victoria-victoria-falls-zimbabwe": {
    "price": 1293,
@@ -806,14 +806,14 @@
    "per_night": 272.0
   },
   "jambo-riu-zanzibar-tanzania": {
-   "price": 1239,
+   "price": 1288,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 177.0
+   "per_night": 184.0
   },
   "jani-soneva-maldives-all-locations-maldives": {
    "price": 16835,
@@ -946,14 +946,14 @@
    "per_night": 610.0
   },
   "maritim-mauritius-resort-spa-balaclava-mauritius": {
-   "price": 1274,
+   "price": 1141,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 182.0
+   "per_night": 163.0
   },
   "meeru-maldives-resort-island-meeru-maldives": {
    "price": 1435,
