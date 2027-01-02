@@ -1,5 +1,5 @@
 {
- "generated_utc": "2027-01-01T10:07:12+00:00",
+ "generated_utc": "2027-01-02T09:32:49+00:00",
  "currency": "GBP",
  "search": {
   "nights": 7,
@@ -116,14 +116,14 @@
    "per_night": 316.0
   },
   "amaan-bungalows-zanzibar-tanzania": {
-   "price": 518,
+   "price": 504,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 74.0
+   "per_night": 72.0
   },
   "anantara-kihavah-maldives-villas-maldives-all-locations-maldives": {
    "price": 9352,
@@ -206,14 +206,14 @@
    "per_night": 1488.0
   },
   "atoll-riu-maldives-all-locations-maldives": {
-   "price": 1834,
+   "price": 1862,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 262.0
+   "per_night": 266.0
   },
   "attitude-matemwe-zanzibar-tanzania": {
    "price": 987,
@@ -326,24 +326,24 @@
    "per_night": 124.0
   },
   "beach-diamonds-mapenzi-zanzibar-tanzania": {
-   "price": 1127,
+   "price": 1169,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 161.0
+   "per_night": 167.0
   },
   "beach-diamonds-thudufushi-villas-water-maldives-all-maldives": {
-   "price": 2702,
+   "price": 2709,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 386.0
+   "per_night": 387.0
   },
   "beach-diani-reef-resort-spa-diani-beach-kenya": {
    "price": 1442,
@@ -746,14 +746,14 @@
    "per_night": 300.0
   },
   "island-medhufushi-resort-maldives-all-locations-maldives": {
-   "price": 847,
+   "price": 882,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 121.0
+   "per_night": 126.0
   },
   "island-nautica-paradise-resort-villa-maldives-all-locations-maldives": {
    "price": 1540,
@@ -806,14 +806,14 @@
    "per_night": 271.0
   },
   "jambo-riu-zanzibar-tanzania": {
-   "price": 1281,
+   "price": 1288,
    "board": "",
    "nights": 7,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 183.0
+   "per_night": 184.0
   },
   "jani-soneva-maldives-all-locations-maldives": {
    "price": 16758,
@@ -876,14 +876,14 @@
    "per_night": 228.0
   },
   "lodge-river-zambezi-victoria-falls-zimbabwe": {
-   "price": 366,
+   "price": 369,
    "board": "",
    "nights": 3,
    "adults": 2,
    "rooms": 1,
    "basis": "total for the room, accommodation only",
    "source": "hotel page calendar",
-   "per_night": 122.0
+   "per_night": 123.0
   },
   "lodge-the-wallow-victoria-falls-zimbabwe": {
    "price": 1425,
@@ -1138,7 +1138,7 @@
    "is_destination_tile": true
   },
   "maldives": {
-   "price": 847,
+   "price": 882,
    "board": "",
    "nights": 7,
    "adults": 2,
@@ -1171,7 +1171,7 @@
    "is_destination_tile": true
   },
   "victoria-falls": {
-   "price": 366,
+   "price": 369,
    "board": "",
    "nights": 3,
    "adults": 2,
